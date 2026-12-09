@@ -16,4 +16,4 @@
 
 **Lesson:** make every score explainable, and test the parser against the awkward cases first (CRLF, renames, plain patches).
 
-**Screenshots:** marketing/ (gitignored). Browser preview was declined this run, so UI verification is by tests and build only; a visual pass is still pending.
+**Screenshots:** marketing/slide-01.png to slide-08.png, marketing/pr-risk-radar-carousel.pdf, caption in marketing/caption.txt. Built from the live app with the sample PR. Slides were checked visually and two layout fixes were made (cover wrap, bottom caption overlap).
