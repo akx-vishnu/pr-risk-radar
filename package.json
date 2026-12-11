@@ -27,5 +27,18 @@
     "typescript": "~7.0.2",
     "vite": "^8.4.0",
     "vitest": "^5.1.2"
-  }
+  },
+  "description": "Explainable 0 to 100 risk score for a GitHub pull request.",
+  "homepage": "https://pr-risk-radar-akshaj.vercel.app",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/akx-vishnu/pr-risk-radar.git"
+  },
+  "keywords": [
+    "code-review",
+    "pull-requests",
+    "devtools",
+    "react"
+  ],
+  "license": "MIT"
 }

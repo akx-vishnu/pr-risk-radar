@@ -1,5 +1,9 @@
 # PR Risk Radar
 
+**Live: https://pr-risk-radar-akshaj.vercel.app**
+
+![pr-risk-radar running at https://pr-risk-radar-akshaj.vercel.app](docs/screenshot.png)
+
 Score a GitHub pull request **before** you review it. Paste a diff or a public PR link and get a 0–100 risk score, the reasons behind it, and a reviewer checklist you can share as a link.
 
 - **Explainable:** every point comes from a named signal (size, spread, sensitive paths, test gaps, debug leftovers, removed tests, possible secrets, lockfile churn).
