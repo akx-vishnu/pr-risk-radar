@@ -69,4 +69,6 @@ React 19 · TypeScript (strict) · Vite · Web Workers · Vitest + jsdom · Test
 - Anonymous GitHub API calls are limited to 60 per hour per IP. Paste the diff when you hit the limit.
 - Share links are capped at about 12,000 characters of diff.
 
-Built by Akshaj V Nair · https://akshajvnair-dev.vercel.app
+Built by [Akshaj V Nair](https://akshajvnair.vercel.app)
+
+[![GitHub: akx-vishnu](https://img.shields.io/badge/GitHub-akx--vishnu-181717?logo=github)](https://github.com/akx-vishnu)
